@@ -90,3 +90,5 @@ Razorpay appears at checkout as "coming later" and is switched off. To make it w
 - Order confirmation emails
 - Delivery charges, returns and privacy pages, and food-business compliance details
 - Your own product photography and domain
+
+Automatic deployment test - December 2026
