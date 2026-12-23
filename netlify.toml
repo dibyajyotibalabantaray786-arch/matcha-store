@@ -1,0 +1,31 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# Public browser values (Supabase project URL and publishable key), not secrets.
+[build.environment]
+  NODE_VERSION = "22"
+  VITE_SUPABASE_URL = "https://ektpfzakxgmimpwydrqi.supabase.co"
+  VITE_SUPABASE_ANON_KEY = "sb_publishable_gi-XU7JhybEQuX0IKkUj6A_Upu8TLWX"
+
+[dev]
+  command = "npm run dev"
+  targetPort = 5173
+
+# Lets React Router handle page addresses such as /shop when opened directly.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "SAMEORIGIN"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
