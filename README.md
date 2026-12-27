@@ -6,6 +6,10 @@ Matcha Grove is a modern storefront concept featuring a product catalogue with I
 
 «Demo project: This application does not process real payments. The storefront is currently private and requires Netlify team access.»
 
+## Preview
+
+![Matcha Grove Homepage](homepage.png)
+
 Features
 
 - Product catalogue with prices in Indian rupees (INR)
